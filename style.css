@@ -1,0 +1,100 @@
+.box{width: 200px;
+height: 200px;
+border:1px solid}
+
+.box2{width: 200px;
+height: 200px;
+border:1px solid}
+
+.box3{width: 200px;
+height: 200px;
+border:1px solid}
+
+.box4{width: 200px;
+height: 200px;
+border:1px solid}
+
+.box5{width: 400px;
+height: 200px;
+display: flex;
+flex-direction: row;}
+.box51{width: 200px;
+height: 200px;
+border:1px solid}
+.box52{width: 200px;
+height: 200px;
+border:1px solid}
+
+.box6{width: 400px;
+height: 200px;
+display: flex;
+flex-direction: row;}
+.box61{width: 200px;
+height: 200px;
+border:1px solid}
+.box62{width: 200px;
+height: 200px;
+border:1px solid}
+
+.box7{display: grid;
+grid-template-columns: 200px 200px;
+grid-template-rows:200px 200px;
+grid-template-areas: "box71 box72"
+                     "box73 box74";}
+.box71{grid-area:box71;
+border:1px solid}
+.box72{grid-area:box72;
+border:1px solid}
+.box73{grid-area:box73;
+border:1px solid}
+.box74{grid-area:box74;
+border:1px solid}
+.img{width: 100%;
+height: 100%;}
+
+.p8{font-size: 50px;}
+
+.box9{width: 400px;
+height: 200px;
+display: flex;
+flex-direction: row;}
+.box91{width: 200px;
+height: 200px;
+border:1px solid}
+.box92{width: 200px;
+height: 200px;
+border:1px solid}
+
+.p10{font-size: 60px;}
+
+
+.box:hover{background-color: red;}
+
+.box2:hover{width: 400px;
+height: 200px;}
+
+.box3:hover{border-radius: 100px;}
+
+.box4:hover{border-radius: 100px;
+background-color: red;
+transition: all 2s linear 1s;}
+
+.box51:hover+.box52{opacity:0;}
+
+.box61:hover+.box62{border-radius:100px;}
+
+.box71:hover{border-color: red;}
+.box72:hover{border-color: red;}
+.box73:hover{border-color: red;}
+.box74:hover{border-color: red;}
+
+.p8:hover{font-size: 100px;
+color: lightskyblue;
+transition: all 1s linear 1s;
+}
+
+.box91:hover{opacity:0;transition: all 1s linear 0.5s;}
+.box92:hover{opacity:0;transition: all 1s linear 0.5s;}
+
+.p10:hover{transition: color 1.5s ease 2s;
+color:red}
